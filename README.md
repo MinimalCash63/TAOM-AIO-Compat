@@ -8,7 +8,7 @@ Website: [minimalcash63.github.io/TAOM-MODS](https://minimalcash63.github.io/TAO
 
 Makes popular Bannerlord mods work with TAOM (Tales from the Age of Men) 2.0.41 or newer on Bannerlord 1.5.7. Single player only for now. Checked with TAOM 2.0.42. It doesn't edit or replace those mods; install them from their own pages.
 
-Current version: v1.5.68. Played in single player on v1.5.51. v1.5.68 has not been started in a game yet. v1.5.67, the version before it, was started once in single player on 7 Dec 2026 for about ten minutes (a new campaign and a few short fights), with no crash and no error from this module. The v1.5.68 changes and the other parts added since v1.5.52 were checked against the real game and mod files but have not each been seen in a running game.
+Current version: v1.5.68.
 
 > [!NOTE]
 > **Libraries:** TAOM provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.
@@ -17,19 +17,13 @@ Current version: v1.5.68. Played in single player on v1.5.51. v1.5.68 has not be
 > **Not showing in the launcher?** The folder is probably one level too deep. `Modules\TAOM-AIO-Compat` must hold `SubModule.xml` and `bin` directly; if it holds another `TAOM-AIO-Compat` folder, move that one into `Modules`.
 
 > [!NOTE]
-> **RBM (Realistic Battle Mod) is no longer supported (v1.5.53).** Its switch is gone; with RBM ticked, RBM runs with its own values next to TAOM's, and that is not covered. Immortalis is covered by one Diplomacy setting and, since v1.5.57, by the switch "Armour kinds for Immortalis", and since v1.5.58 by the switch "TAOM's rules next to Immortalis".
+> **Immortalis:** covered by one Diplomacy setting and the switches "Armour kinds for Immortalis" and "TAOM's rules next to Immortalis". They do nothing unless Immortalis TAOM is ticked.
+
+> [!WARNING]
+> **TAOM Voices:** don't tick TAOM Voices on Bannerlord 1.5.7.
 
 > [!NOTE]
-> **TAOM Voices, Limitless and the Dual Wield switch are gone (v1.5.55).** TAOM Voices is no longer supported: do not tick it on Bannerlord 1.5.7, because this module no longer lets it start there and no longer guards its campaign start. Limitless is no longer covered: bigger battles now come from Immortalis, and this module has no settings for it. Dual Wield needs no switch any more: use Dual Wield 0.10.9 or newer. Settings saved by an older version need no action.
-
-> [!NOTE]
-> **RTS Camera and BattleSize Resized are no longer covered (v1.5.53).** Their switches and settings are gone from Mod Options, and they are not on the tested mod list. Settings saved by an older version need no action.
-
-> [!NOTE]
-> **AI Influence is no longer covered (v1.5.67).** The AI Influence switch, its four settings and the Diplomacy setting "Diplomacy's peace is not cancelled by AI Influence" are gone. Settings saved by an older version load as they are; nothing to do.
-
-> [!NOTE]
-> **Co-op:** single player only for now. Co-op is no longer on the covered list (v1.5.67). While Coop is ticked, TAOM uses the game's standard UI instead of its own, even in single player. Many of this module's switches turn themselves off, and Co-op adds its own characters to your save, so keep saves made with Coop ticked apart from your single-player saves.
+> **Co-op:** single player only for now. While Coop is ticked, TAOM uses the game's standard UI instead of its own, even in single player. Many of this module's switches turn themselves off, and Co-op adds its own characters to your save, so keep saves made with Coop ticked apart from your single-player saves.
 
 ## What's new since v1.5.24
 
@@ -50,19 +44,19 @@ Current version: v1.5.68. Played in single player on v1.5.51. v1.5.68 has not be
 - The Fourberie fixes are now this module's own work.
 - v1.5.53: RTS Camera, BattleSize Resized and RBM are no longer covered; their switches and settings are gone.
 - v1.5.54: the settings page is tidied up. Every entry has a new name and description, and the entries are sorted into one group per mod. Saved settings are kept; every setting does the same as before.
-- v1.5.55: the Dual Wield switch, everything for TAOM Voices and everything for Limitless are gone (see the note above). More Formation Banners loses its limit on back flags in very big battles, which read Limitless' numbers. Diplomacy's lower war exhaustion per casualty now applies while Immortalis is ticked.
+- v1.5.55: the Dual Wield switch, everything for TAOM Voices and everything for Limitless are gone. More Formation Banners loses its limit on back flags in very big battles, which read Limitless' numbers. Diplomacy's lower war exhaustion per casualty now applies while Immortalis is ticked.
 - v1.5.56: new switch "Horn blowers in battles and sieges" (single player). TAOM's horn blowers, until now only in TAOM's muster battles, also in campaign battles, sieges, sally-outs and Custom Battles started without the muster: on each side of 30 men or more, one soldier in every formation of 10 or more sounds his people's TAOM horn when the formation starts to attack or to march, with TAOM's rally. Male Men, Orcs and Uruks on foot raise a horn; others only sound it. Elves use TAOM's elf horn and Dwarves TAOM's spare second horn. With Immersive Battlefields, a side with a living horn blower hears only TAOM's horn on a charge.
-- v1.5.57: new switch "Armour kinds for Immortalis" (single player; only with Immortalis TAOM ticked). Immortalis' armour material rule knows no TAOM or Armory armour, so it does nothing on TAOM gear. With the switch on, the patch tells Immortalis which of those pieces are mail, scale or plate. The setting "Armour kinds follow" chooses how: by TAOM's tiers, by the look of the piece, or (default) by the look for heavy, elite and lords' armour only. Pieces listed as metal stop most sword and axe cuts, arrows and thrusts, maces and hammers hit as before, and a swing no longer carries on through a soldier in metal armour. No file of Immortalis is changed. Not each seen in a running game yet.
+- v1.5.57: new switch "Armour kinds for Immortalis" (single player; only with Immortalis TAOM ticked). Immortalis' armour material rule knows no TAOM or Armory armour, so it does nothing on TAOM gear. With the switch on, the patch tells Immortalis which of those pieces are mail, scale or plate. The setting "Armour kinds follow" chooses how: by TAOM's tiers, by the look of the piece, or (default) by the look for heavy, elite and lords' armour only. Pieces listed as metal stop most sword and axe cuts, arrows and thrusts, maces and hammers hit as before, and a swing no longer carries on through a soldier in metal armour. No file of Immortalis is changed.
 - v1.5.58: new switch "TAOM's rules next to Immortalis" (single player; only with Immortalis TAOM ticked). With TAOM, Immortalis changes a few things TAOM sets itself. Three settings, on by default, keep TAOM's own: the starting gold of a new campaign (2,000 to 4,000 by people, not Immortalis' 15,000), TAOM's looters and bandit party sizes (Immortalis would remove the looters and double other bandit parties), and TAOM's companion limit. In Immortalis' mode "TAOM only", TAOM's Smart Cavalry AI and Charge Knockdown follow TAOM's own settings again. Immortalis' party sizes, its Household and its handling of fallen soldiers and dead mounts stay as Immortalis has them. No file and no saved setting of Immortalis is changed.
-- v1.5.59: two new switches under "TAOM itself". "Hide unused vanilla items" (single player) takes the game's own gear that nobody in a TAOM campaign wears out of shops, loot, workshop output and prizes, and keeps the vanilla gear TAOM's troops do wear in the towns of the peoples who wear it. "TAOM names for vanilla items" gives 146 vanilla items a Middle-earth name and puts a people's tag in front of 449 pieces (451 since v1.5.68). Not each seen in a running game yet.
-- v1.5.60: three new switches for Artem's mods Artem Core, Artems Cinematic Combat and Artems Cinematic Charges (single player; each does nothing unless its mod is ticked). They keep TAOM's creatures out of the cinematic moves, which are made for human bodies, stop cinematic moves where Cinematic Combat cannot finish them, and stop your mouse and keys from starting moves for your hero while you command from above in Immortalis' RTS view or on TAOM's Seat of Seeing. With Immortalis ticked, AI soldiers do not sprint. No file of Artem's mods is included or changed. Not each seen in a running game yet, and Artem's mods are not on the tested mod list.
+- v1.5.59: two new switches under "TAOM itself". "Hide unused vanilla items" (single player) takes the game's own gear that nobody in a TAOM campaign wears out of shops, loot, workshop output and prizes, and keeps the vanilla gear TAOM's troops do wear in the towns of the peoples who wear it. "TAOM names for vanilla items" gives 146 vanilla items a Middle-earth name and puts a people's tag in front of 449 pieces (451 since v1.5.68).
+- v1.5.60: three new switches for Artem's mods Artem Core, Artems Cinematic Combat and Artems Cinematic Charges (single player; each does nothing unless its mod is ticked). They keep TAOM's creatures out of the cinematic moves, which are made for human bodies, stop cinematic moves where Cinematic Combat cannot finish them, and stop your mouse and keys from starting moves for your hero while you command from above in Immortalis' RTS view or on TAOM's Seat of Seeing. With Immortalis ticked, AI soldiers do not sprint. No file of Artem's mods is included or changed.
 - v1.5.62: new switch "Tournaments: one bet, in round one" under "TAOM itself" (single player). One bet per tournament, before your round one match, instead of one before every round.
 - v1.5.63: mod buttons on TAOM's map bar (single player). Retinues' Troops button keeps its icon, Artem Core's calendar sits right of TAOM's clock, Diplomacy's war bar sits below TAOM's War of the Ring bar, an optional Fourberie button is next to the calendar (off by default), and TAOM's own Fiefs and Cheats buttons get TAOM's icons and names.
 - v1.5.64: switches for Artems Lively Animations and Artems Better Party Visuals (single player). Lively's wounds only on bodies made for them and never on anyone who can dual wield, dwarves and hill trolls keep a spear-and-shield stance, fleeing men keep their weapons, one wound slow-down next to Immortalis, tournament rounds get harder again; Better Party Visuals' map figures get their own race, none for spider broods and none for foreign parties while TAOM hides troop counts, no War Sails ship check, and spacing for TAOM's smaller figures.
 - v1.5.65: switch for Artems Chariots (single player). TAOM's Wainrider chariots keep TAOM's rider animations and riders of Artem's chariot use his; two tier 6 chariot troops for Rhûn and Khand; Middle-earth names and set prices for his chariot items, carts out of shops but lootable; his Calradian chariot troops hidden; his Hitch button can be turned off.
 - v1.5.66: works with Immortalis TAOM 1.5.7.2, which renamed its module to ImmortalisTAOM, and still with the older ImmortalisTAOM148. Every Immortalis part (armour kinds, TAOM's rules next to Immortalis, the Diplomacy hold, the Lively and Artem guards) finds either one.
-- v1.5.67: everything for AI Influence is gone (see the note above). The switch "Prices follow tier" is gone: TAOM's own prices apply, also in a campaign started with it on. Artems Chariots: the Chariot Team now costs 167,757 and each cart 9,759, together 177,516, the price of TAOM's own Wainrider War Chariot; the Hitch button is off by default, but a setting saved as on in an older version stays on, so untick it in Mod Options. Co-op is no longer on the covered list: single player only for now.
-- v1.5.68: in a new campaign a town's shop no longer starts with other peoples' gear; five more vanilla pieces are not for sale; the Falchion is Harad's and the Steppe War Bow is Rhûn's; new switch "Each people's own stealth kit and enlistment bow" under "TAOM itself" (single player); Xorberax's Legacy: bleeding soldiers slow down instead of standing still. Not started in a game yet.
+- v1.5.67: everything for AI Influence is gone. The switch "Prices follow tier" is gone: TAOM's own prices apply, also in a campaign started with it on. Artems Chariots: the Chariot Team now costs 167,757 and each cart 9,759, together 177,516, the price of TAOM's own Wainrider War Chariot; the Hitch button is off by default, but a setting saved as on in an older version stays on, so untick it in Mod Options. Co-op is no longer on the covered list: single player only for now.
+- v1.5.68: in a new campaign a town's shop no longer starts with other peoples' gear; five more vanilla pieces are not for sale; the Falchion is Harad's and the Steppe War Bow is Rhûn's; new switch "Each people's own stealth kit and enlistment bow" under "TAOM itself" (single player); Xorberax's Legacy: bleeding soldiers slow down instead of standing still.
 - My Little Warband is not covered; leave it unticked.
 
 ## What each switch does
@@ -122,9 +116,9 @@ The notice works from v1.5.49 on, so players on v1.5.24 hear about this version 
 2. Put the `TAOM-AIO-Compat` folder from the zip into Bannerlord's `Modules` folder. To update, replace the old folder.
 3. In the launcher, tick "TAOM AIO Compatibility Patch" right after TAOM, above the mods it covers.
 
-## Tested mods
+## Mods and load order
 
-Played with this module on Bannerlord 1.5.7, in this load order:
+Load order on Bannerlord 1.5.7, top to bottom in the launcher:
 
 1. TAOM Dependencies 2.0.42 and its four library entries
 2. Native, SandBoxCore, Sandbox, StoryMode, CustomBattle
@@ -172,7 +166,7 @@ Open an issue with your mod list and `Documents\Mount and Blade II Bannerlord\Lo
 - Diplomacy by the Diplomacy Team ([Nexus 832](https://www.nexusmods.com/mountandblade2bannerlord/mods/832))
 - Fourberie by Spinozart1 ([Nexus 2969](https://www.nexusmods.com/mountandblade2bannerlord/mods/2969))
 - Tier Visual by Alex822007 ([Nexus 12004](https://www.nexusmods.com/mountandblade2bannerlord/mods/12004)). Files not included; install the original.
-- Dual Wield and Dual Wield - TAOM by the TAOM mod developers
+- Dual Wield by the TAOM mod developers
 - Bannerlord Co-op by the Bannerlord Co-op team: this module only reads whether Co-op is running, so it can stand aside. None of its files or code are included.
 
 None of these mods' files are included.
