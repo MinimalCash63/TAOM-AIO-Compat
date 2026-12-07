@@ -114,33 +114,57 @@ The notice works from v1.5.49 on, so players on v1.5.24 hear about this version 
 
 1. Install TAOM and the mods you want from their own pages.
 2. Put the `TAOM-AIO-Compat` folder from the zip into Bannerlord's `Modules` folder. To update, replace the old folder.
-3. In the launcher, tick "TAOM AIO Compatibility Patch" right after TAOM, above the mods it covers.
+3. In the launcher, tick "TAOM AIO Compatibility Patch" below TAOM Map and above the other mods it covers. Only Artems Chariots goes above it.
 
 ## Mods and load order
 
 Load order on Bannerlord 1.5.7, top to bottom in the launcher:
 
-1. TAOM Dependencies 2.0.42 and its four library entries
-2. Native, SandBoxCore, Sandbox, StoryMode, CustomBattle
-3. LOTRLOME Armory 2.0.42
-4. Dual Wield 0.10.9
-5. TAOM 2.0.42
-6. TAOM Map 2.0.42
-7. TAOM AIO Compatibility Patch
-8. Xorberax's Legacy 1.0.8.8
-9. Diplomacy 1.5.7
-10. Fourberie 1.5.7.0
-11. Bodyguards Reloaded 1.2.13
-12. Retinues 2.0.0.16
-13. Dismemberment Plus 2.0.8.8
-14. Realistic Blood 1.1.7
-15. Perfect Fire Arrows 6.8.3
-16. Immersive Battlefields 3.7.0
-17. More Formation Banners 1.0.7
-18. Party Quality 1.2.3
-19. Tier Visual 2.6
-20. Improved Garrisons 4.3.1.0
-21. Hold the Line b0.2.5
+1. TAOM Dependencies 2.0.42
+2. Harmony (provided by TAOM.Dependencies)
+3. ButterLib (provided by TAOM.Dependencies)
+4. UIExtenderEx (provided by TAOM.Dependencies)
+5. MBOptionScreen / MCM (provided by TAOM.Dependencies)
+6. Native 1.5.7
+7. SandBox Core 1.5.7
+8. Sandbox 1.5.7
+9. StoryMode 1.5.7
+10. CustomBattle 1.5.7
+11. Birth and Aging Options 1.5.7
+12. LOTRLOME Armory 2.0.42
+13. Dual Wield 0.10.9
+14. TAOM 2.0.42
+15. TAOM Map 2.0.42
+16. Artems Chariots 1.0.2
+17. TAOM AIO Compatibility Patch 1.5.68
+18. TAOM - Age of the Ring Music 1.1.0
+19. Xorberax's Legacy 1.0.8.8
+20. Diplomacy 1.5.7
+21. Fourberie 1.5.7.2
+22. Bodyguards Reloaded 1.2.13
+23. Dismemberment Plus 2.0.8.8
+24. Realistic Blood 1.1.8
+25. Perfect Fire Arrows 6.8.4
+26. Immersive Battlefields 3.7.0
+27. More Formation Banners 1.0.7
+28. Party Quality 1.2.3
+29. Tier Visual 1.4.6
+30. Improved Garrisons 4.3.1.0
+31. Hold the Line b0.2.5
+32. TAOM Extra Loading Screens 1.0.2
+33. Artem Core 1.0.5
+34. Artems Cinematic Combat 1.5.0.2
+35. Artems Cinematic Charges 1.0.6.1
+36. Artems Lively Animations 1.3.7
+37. Artems Better Party Visuals 1.0.8
+38. Artems Nostalgic Conversation 1.0.8
+39. Artems Better UI Visuals 1.0.5
+40. Immortalis TAOM 1.5.7.2
+
+Everything below TAOM Map is optional, apart from this module. Leave out the mods you don't use and keep the ones you do use in the same order.
+
+- Artems Chariots is the only covered mod that goes above this module. Artem's other mods go below it, and Immortalis TAOM last.
+- Retinues, if you use it: tick it after Bodyguards Reloaded.
 
 ## Known issues
 
@@ -160,12 +184,15 @@ Open an issue with your mod list and `Documents\Mount and Blade II Bannerlord\Lo
 - Retinues by bolaft ([Nexus 8847](https://www.nexusmods.com/mountandblade2bannerlord/mods/8847))
 - Hold the Line - Infantry AI by UirosRios ([Nexus 14409](https://www.nexusmods.com/mountandblade2bannerlord/mods/14409))
 - Bodyguards - Companion Escort Overhaul by Exiur, based on Bodyguards by carbon198 ([Nexus 9492](https://www.nexusmods.com/mountandblade2bannerlord/mods/9492))
-- Xorberax's Legacy and Dismemberment Plus by TheSchwarz1, original mods by Xorberax ([Nexus 3462](https://www.nexusmods.com/mountandblade2bannerlord/mods/3462)), used with his permission. None of his files are included; get his mods from their own pages.
+- Xorberax's Legacy and Dismemberment Plus by TheSchwarz1, original mods by Xorberax ([Nexus 3462](https://www.nexusmods.com/mountandblade2bannerlord/mods/3462), [Nexus 2190](https://www.nexusmods.com/mountandblade2bannerlord/mods/2190)), used with his permission. None of his files are included; get his mods from their own pages.
 - Improved Garrisons by Sidies ([Nexus 688](https://www.nexusmods.com/mountandblade2bannerlord/mods/688))
 - Party Quality by ormuszeus ([Nexus 12979](https://www.nexusmods.com/mountandblade2bannerlord/mods/12979))
 - Diplomacy by the Diplomacy Team ([Nexus 832](https://www.nexusmods.com/mountandblade2bannerlord/mods/832))
 - Fourberie by Spinozart1 ([Nexus 2969](https://www.nexusmods.com/mountandblade2bannerlord/mods/2969))
 - Tier Visual by Alex822007 ([Nexus 12004](https://www.nexusmods.com/mountandblade2bannerlord/mods/12004)). Files not included; install the original.
+- Immersive Battlefields by ShutUpMalfoy ([Nexus 4633](https://www.nexusmods.com/mountandblade2bannerlord/mods/4633))
+- More Formation Banners by hinsterbender ([Nexus 12845](https://www.nexusmods.com/mountandblade2bannerlord/mods/12845))
+- Realistic Blood by Ulfkarl ([Nexus 8328](https://www.nexusmods.com/mountandblade2bannerlord/mods/8328))
 - Dual Wield by the TAOM mod developers
 - Bannerlord Co-op by the Bannerlord Co-op team: this module only reads whether Co-op is running, so it can stand aside. None of its files or code are included.
 
