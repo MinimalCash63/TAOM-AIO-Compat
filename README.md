@@ -2,13 +2,13 @@
 
 > [!CAUTION]
 > **Read this before you download.**
-> Download the mod here: [TAOM-AIO-Compat-v1.5.68.zip](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/download/v1.5.68/TAOM-AIO-Compat-v1.5.68.zip) (also under [Releases](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest)). Don't use the green Code → Download ZIP button; it has no mod in it. Drag the `TAOM-AIO-Compat` folder from the zip into your Bannerlord `Modules` folder.
+> Download the mod here: [TAOM-AIO-Compat-v1.5.69.zip](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/download/v1.5.69/TAOM-AIO-Compat-v1.5.69.zip) (also under [Releases](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest)). Don't use the green Code → Download ZIP button; it has no mod in it. Drag the `TAOM-AIO-Compat` folder from the zip into your Bannerlord `Modules` folder.
 
 Website: [minimalcash63.github.io/TAOM-MODS](https://minimalcash63.github.io/TAOM-MODS/), with both TAOM mods and a link to Coodsz's TAOM co-op tools.
 
 Makes popular Bannerlord mods work with TAOM (Tales from the Age of Men) 2.0.41 or newer on Bannerlord 1.5.7. Single player only for now. Checked with TAOM 2.0.42. It doesn't edit or replace those mods; install them from their own pages.
 
-Current version: v1.5.68.
+Current version: v1.5.69.
 
 > [!NOTE]
 > **Libraries:** TAOM provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.
@@ -57,6 +57,7 @@ Current version: v1.5.68.
 - v1.5.66: works with Immortalis TAOM 1.5.7.2, which renamed its module to ImmortalisTAOM, and still with the older ImmortalisTAOM148. Every Immortalis part (armour kinds, TAOM's rules next to Immortalis, the Diplomacy hold, the Lively and Artem guards) finds either one.
 - v1.5.67: everything for AI Influence is gone. The switch "Prices follow tier" is gone: TAOM's own prices apply, also in a campaign started with it on. Artems Chariots: the Chariot Team now costs 167,757 and each cart 9,759, together 177,516, the price of TAOM's own Wainrider War Chariot; the Hitch button is off by default, but a setting saved as on in an older version stays on, so untick it in Mod Options. Co-op is no longer on the covered list: single player only for now.
 - v1.5.68: in a new campaign a town's shop no longer starts with other peoples' gear; five more vanilla pieces are not for sale; the Falchion is Harad's and the Steppe War Bow is Rhûn's; new switch "Each people's own stealth kit and enlistment bow" under "TAOM itself" (single player); Xorberax's Legacy: bleeding soldiers slow down instead of standing still.
+- v1.5.69: new switch for Smithing Essentials by Andthorn (TAOM Edition): when you deliver an armour or horse armour order, the piece is not put on the lord who ordered it, so lords keep the gear TAOM gives them.
 - My Little Warband is not covered; leave it unticked.
 
 ## What each switch does
@@ -84,7 +85,8 @@ Each mod has its own group in Mod Options (MCM), on the "TAOM AIO Compatibility 
 - Mod buttons on TAOM's map bar (single player, new in v1.5.63, four entries in four groups, restart needed): TAOM shows its own map bar in place of the game's, so buttons that other mods put on the game's bar were missing. Retinues' Troops button keeps Retinues' own icon also after TAOM reloads its icons (part of the Retinues switch). "Map bar: icons for Fiefs and Cheats" (under "TAOM itself", on) gives TAOM's Fiefs button, and its Cheats button while TAOM's cheat menu is on, TAOM's own icons and names. "Artem's calendar on TAOM's map bar" (Artem Core, on) puts Artem Core's own calendar button right of TAOM's clock; a click opens the calendar and pauses time. "Diplomacy's war bar below TAOM's" (Diplomacy, on) moves Diplomacy's war exhaustion bar below TAOM's War of the Ring bar, so it no longer covers it. "Fourberie button on the map bar" (Fourberie, off by default) adds a button with the game's roguery icon next to the calendar that does the same as Fourberie's base key (Ctrl+F unless you changed it). Only icons that already exist in TAOM, the game or the mod are used; no file of TAOM, the game or any mod is changed.
 - Artems Lively Animations and Artems Better Party Visuals (single player, new in v1.5.64, two main switches in their own groups, restart needed; each does nothing unless its mod by Artem is ticked): "Artems Lively Animations with TAOM": dwarves, trolls, Sauron, the Nazgûl, Saruman, TAOM's other creatures, bodies of unknown shape and anyone who can dual wield get no wounds and no scared reaction from Lively; your hero is wounded like everyone else unless he can dual wield (while "Wounds only on bodies made for them" is on), or unless you turn on "Your hero is spared from wounds"; dwarves and hill trolls with spear and shield use TAOM's own animations for Lively's new stance; fleeing men keep their weapons; next to Immortalis' "Wounded men fight worse" only Immortalis slows the wounded; tournament rounds get harder again as in the game. "Artems Better Party Visuals with TAOM": the extra map figures get their own race, spider broods get none, foreign parties get none while TAOM's "Hide Exact Troop Counts" is on, the War Sails ship part does not run every frame, and the figures are spaced for TAOM's figure size. No file of Artem's mods is included or changed; his mods come from his Patreon page (patreon.com/ArtemOfficial).
 - Artems Chariots (single player, new in v1.5.65, one main switch with five settings in its own group; does nothing unless Artems Chariots by Artem is ticked): TAOM's Wainrider chariots keep TAOM's rider animations, while riders of Artem's chariot use his and get their usual animations back when they step down; two new tier 6 troops ride his chariot, the [Rhûn] Wainrider Chariot (from Wainrider Horseman, on into TAOM's Wainrider Swift-Chariot) and the [Khand] Variag Charioteer (from Loke-Rim Cavalry, so lords of Rhûn and Khand both get them); his items get Middle-earth names and set prices (Chariot Team 167,757, each cart 9,759: together the price of TAOM's own Wainrider War Chariot), the carts are not sold in shops but can be looted, and his four Greek bronze pieces are neither sold nor looted; his two Calradian chariot troops are hidden; his Hitch button is off by default (a team costs far more than the two horses it is made from) and can be turned on mid-game. Load Artems Chariots after LOTRLOME_Armory and before this module. Do not untick Artems Chariots or this module in a campaign whose parties hold the new troops or his items. No file of Artem's is included or changed; his mods come from his Patreon page (patreon.com/ArtemOfficial).
-- Artem's mods (single player, new in v1.5.60; three main switches in the groups "Artem Core", "Artems Cinematic Combat" and "Artems Cinematic Charges", each does nothing unless its mod is ticked): "Artem Core with TAOM": dwarves, trolls, Sauron, the Nazgûl, TAOM's other creatures and the crews of mumak towers stay out of kill moves, matched combat, masterstrikes, charges, bleed-outs and mercy kills and do not sprint or dodge, and so does anyone another mod has made unkillable, such as TAOM's tower gunners; orcs, uruks and goblins take part unless you turn their setting off. "Artems Cinematic Combat with TAOM": hits start no cinematic moves in sally-outs and other missions where Cinematic Combat never finishes them; a fighter left unkillable after a kill move can be hurt again; your inputs start no moves for your hero while you are in Immortalis' RTS view or on TAOM's Seat of Seeing; an optional setting, off by default and not measured, makes Cinematic Combat's checks lighter in big battles. "Artems Cinematic Charges with TAOM": while Immortalis is ticked, AI soldiers do not sprint (the formation sprint key then does nothing for them, though its message still shows). The patch only holds single steps of Artem's mods back in memory during battles. Tick Artem's mods below this module. Off: his mods run as he made them.
+- Artem's mods (single player, new in v1.5.60; three main switches in the groups "Artem Core", "Artems Cinematic Combat" and "Artems Cinematic Charges", each does nothing unless its mod is ticked): "Artem Core with TAOM": dwarves, trolls, Sauron, the Nazgûl, TAOM's other creatures and the crews of mumak towers stay out of kill moves, matched combat, masterstrikes, charges, bleed-outs and mercy kills and do not sprint or dodge, and so does anyone another mod has made unkillable, such as TAOM's tower gunners; orcs, uruks and goblins take part unless you turn their setting off. "Artems Cinematic Combat with TAOM": hits start no cinematic moves in sally-outs and other missions where Cinematic Combat never finishes them; a fighter left unkillable after a kill move can be hurt again; your inputs start no moves for your hero while you are in Immortalis' RTS view or on TAOM's Seat of Seeing; an optional setting, off by default, makes Cinematic Combat's checks lighter in big battles. "Artems Cinematic Charges with TAOM": while Immortalis is ticked, AI soldiers do not sprint (the formation sprint key then does nothing for them, though its message still shows). The patch only holds single steps of Artem's mods back in memory during battles. Tick Artem's mods below this module. Off: his mods run as he made them.
+- Smithing Essentials (TAOM Edition, new in v1.5.69, one switch in its own group, on by default, restart needed; does nothing unless Smithing Essentials is ticked): when you deliver an armour or horse armour order, Smithing Essentials puts the piece on the lord who ordered it if it is better than his own, whatever his people or mount. With the switch "Lords keep TAOM's gear when you deliver an order" on, the piece is not put on him, so lords keep the gear TAOM gives them; you are still paid and get the experience, and the lord's party still gets its troop. Off: Smithing Essentials' own behaviour. Use the author's TAOM Edition file and tick it after this module. Recommended in Smithing Essentials' own options: "Learn recipes by crafting" and "Disassembly grants additional research" off. Research hands out recipes for gear of every people; with both off, a recipe comes from taking a piece apart. No file of Smithing Essentials is included or changed.
 - Middle-earth sellswords: four mercenary companies in new campaigns.
 - More Formation Banners: back flags follow TAOM's banner rule.
 - Immersive Battlefields: sounds only, on your PC.
@@ -136,34 +138,36 @@ Load order on Bannerlord 1.5.7, top to bottom in the launcher:
 14. TAOM 2.0.42
 15. TAOM Map 2.0.42
 16. Artems Chariots 1.0.2
-17. TAOM AIO Compatibility Patch 1.5.68
-18. TAOM - Age of the Ring Music 1.1.0
-19. Xorberax's Legacy 1.0.8.8
-20. Diplomacy 1.5.7
-21. Fourberie 1.5.7.2
-22. Bodyguards Reloaded 1.2.13
-23. Dismemberment Plus 2.0.8.8
-24. Realistic Blood 1.1.8
-25. Perfect Fire Arrows 6.8.4
-26. Immersive Battlefields 3.7.0
-27. More Formation Banners 1.0.7
-28. Party Quality 1.2.3
-29. Tier Visual 1.4.6
-30. Improved Garrisons 4.3.1.0
-31. Hold the Line b0.2.5
-32. TAOM Extra Loading Screens 1.0.2
-33. Artem Core 1.0.5
-34. Artems Cinematic Combat 1.5.0.2
-35. Artems Cinematic Charges 1.0.6.1
-36. Artems Lively Animations 1.3.7
-37. Artems Better Party Visuals 1.0.8
-38. Artems Nostalgic Conversation 1.0.8
-39. Artems Better UI Visuals 1.0.5
-40. Immortalis TAOM 1.5.7.2
+17. TAOM AIO Compatibility Patch 1.5.69
+18. Smithing Essentials 4.2.0 (TAOM Edition)
+19. TAOM - Age of the Ring Music 1.1.0
+20. Xorberax's Legacy 1.0.8.8
+21. Diplomacy 1.5.7
+22. Fourberie 1.5.7.2
+23. Bodyguards Reloaded 1.2.13
+24. Dismemberment Plus 2.0.8.8
+25. Realistic Blood 1.1.8
+26. Perfect Fire Arrows 6.8.4
+27. Immersive Battlefields 3.7.0
+28. More Formation Banners 1.0.7
+29. Party Quality 1.2.3
+30. Tier Visual 1.4.6
+31. Improved Garrisons 4.3.1.0
+32. Hold the Line b0.2.5
+33. TAOM Extra Loading Screens 1.0.2
+34. Artem Core 1.0.5
+35. Artems Cinematic Combat 1.5.0.2
+36. Artems Cinematic Charges 1.0.6.1
+37. Artems Lively Animations 1.3.7
+38. Artems Better Party Visuals 1.0.8
+39. Artems Nostalgic Conversation 1.0.8
+40. Artems Better UI Visuals 1.0.5
+41. Immortalis TAOM 1.5.7.2
 
 Everything below TAOM Map is optional, apart from this module. Leave out the mods you don't use and keep the ones you do use in the same order.
 
 - Artems Chariots is the only covered mod that goes above this module. Artem's other mods go below it, and Immortalis TAOM last.
+- Smithing Essentials, if you use it: use the author's TAOM Edition file and tick it right after this module.
 - Retinues, if you use it: tick it after Bodyguards Reloaded.
 
 ## Known issues
@@ -181,6 +185,7 @@ Open an issue with your mod list and `Documents\Mount and Blade II Bannerlord\Lo
 
 - Immortalis by Forever: TAOM edition "Immortalis TAOM" (works with 1.5.7.2, module ImmortalisTAOM, and the older ImmortalisTAOM148) ([Nexus 15088](https://www.nexusmods.com/mountandblade2bannerlord/mods/15088)), main page ([Nexus 14892](https://www.nexusmods.com/mountandblade2bannerlord/mods/14892)); no Immortalis file is included or changed; downloads and bug reports for Immortalis itself belong there
 - Artem Core, Artems Cinematic Combat, Artems Cinematic Charges, Artems Lively Animations, Artems Better Party Visuals and Artems Chariots by Artem ([Patreon](https://www.patreon.com/ArtemOfficial)); no file of his is included or changed; downloads and bug reports for his mods belong on his page
+- Smithing Essentials by Andthorn ([Nexus 14782](https://www.nexusmods.com/mountandblade2bannerlord/mods/14782)). No file of his is included or changed.
 - Retinues by bolaft ([Nexus 8847](https://www.nexusmods.com/mountandblade2bannerlord/mods/8847))
 - Hold the Line - Infantry AI by UirosRios ([Nexus 14409](https://www.nexusmods.com/mountandblade2bannerlord/mods/14409))
 - Bodyguards - Companion Escort Overhaul by Exiur, based on Bodyguards by carbon198 ([Nexus 9492](https://www.nexusmods.com/mountandblade2bannerlord/mods/9492))
