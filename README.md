@@ -2,13 +2,13 @@
 
 > [!CAUTION]
 > **Read this before you download.**
-> Download the mod here: [TAOM-AIO-Compat-v1.5.69.zip](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/download/v1.5.69/TAOM-AIO-Compat-v1.5.69.zip) (also under [Releases](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest)). Don't use the green Code → Download ZIP button; it has no mod in it. Drag the `TAOM-AIO-Compat` folder from the zip into your Bannerlord `Modules` folder.
+> Download the mod here: [TAOM-AIO-Compat-v1.5.70.zip](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/download/v1.5.70/TAOM-AIO-Compat-v1.5.70.zip) (also under [Releases](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest)). Don't use the green Code → Download ZIP button; it has no mod in it. Drag the `TAOM-AIO-Compat` folder from the zip into your Bannerlord `Modules` folder.
 
 Website: [minimalcash63.github.io/TAOM-MODS](https://minimalcash63.github.io/TAOM-MODS/), with both TAOM mods and a link to Coodsz's TAOM co-op tools.
 
 Makes popular Bannerlord mods work with TAOM (Tales from the Age of Men) 2.0.41 or newer on Bannerlord 1.5.7. Single player only for now. Checked with TAOM 2.0.42. It doesn't edit or replace those mods; install them from their own pages.
 
-Current version: v1.5.69.
+Current version: v1.5.70.
 
 > [!NOTE]
 > **Libraries:** TAOM provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.
@@ -58,6 +58,7 @@ Current version: v1.5.69.
 - v1.5.67: everything for AI Influence is gone. The switch "Prices follow tier" is gone: TAOM's own prices apply, also in a campaign started with it on. Artems Chariots: the Chariot Team now costs 167,757 and each cart 9,759, together 177,516, the price of TAOM's own Wainrider War Chariot; the Hitch button is off by default, but a setting saved as on in an older version stays on, so untick it in Mod Options. Co-op is no longer on the covered list: single player only for now.
 - v1.5.68: in a new campaign a town's shop no longer starts with other peoples' gear; five more vanilla pieces are not for sale; the Falchion is Harad's and the Steppe War Bow is Rhûn's; new switch "Each people's own stealth kit and enlistment bow" under "TAOM itself" (single player); Xorberax's Legacy: bleeding soldiers slow down instead of standing still.
 - v1.5.69: new switch for Smithing Essentials by Andthorn (TAOM Edition): when you deliver an armour or horse armour order, the piece is not put on the lord who ordered it, so lords keep the gear TAOM gives them.
+- v1.5.70: the load order and the credits name Music from the Waning Age by TheBoyys in place of TAOM - Age of the Ring Music. No switch changed.
 - My Little Warband is not covered; leave it unticked.
 
 ## What each switch does
@@ -138,9 +139,9 @@ Load order on Bannerlord 1.5.7, top to bottom in the launcher:
 14. TAOM 2.0.42
 15. TAOM Map 2.0.42
 16. Artems Chariots 1.0.2
-17. TAOM AIO Compatibility Patch 1.5.69
+17. TAOM AIO Compatibility Patch 1.5.70
 18. Smithing Essentials 4.2.0 (TAOM Edition)
-19. TAOM - Age of the Ring Music 1.1.0
+19. Music from the Waning Age 1.4.7
 20. Xorberax's Legacy 1.0.8.8
 21. Diplomacy 1.5.7
 22. Fourberie 1.5.7.2
@@ -168,6 +169,7 @@ Everything below TAOM Map is optional, apart from this module. Leave out the mod
 
 - Artems Chariots is the only covered mod that goes above this module. Artem's other mods go below it, and Immortalis TAOM last.
 - Smithing Essentials, if you use it: use the author's TAOM Edition file and tick it right after this module.
+- Music from the Waning Age, if you use it: it needs TAOM 2.0.42. Untick and remove TAOM - Age of the Ring Music if you still have it.
 - Retinues, if you use it: tick it after Bodyguards Reloaded.
 
 ## Known issues
@@ -186,6 +188,7 @@ Open an issue with your mod list and `Documents\Mount and Blade II Bannerlord\Lo
 - Immortalis by Forever: TAOM edition "Immortalis TAOM" (works with 1.5.7.2, module ImmortalisTAOM, and the older ImmortalisTAOM148) ([Nexus 15088](https://www.nexusmods.com/mountandblade2bannerlord/mods/15088)), main page ([Nexus 14892](https://www.nexusmods.com/mountandblade2bannerlord/mods/14892)); no Immortalis file is included or changed; downloads and bug reports for Immortalis itself belong there
 - Artem Core, Artems Cinematic Combat, Artems Cinematic Charges, Artems Lively Animations, Artems Better Party Visuals and Artems Chariots by Artem ([Patreon](https://www.patreon.com/ArtemOfficial)); no file of his is included or changed; downloads and bug reports for his mods belong on his page
 - Smithing Essentials by Andthorn ([Nexus 14782](https://www.nexusmods.com/mountandblade2bannerlord/mods/14782)). No file of his is included or changed.
+- Music from the Waning Age by TheBoyys ([Nexus 9990](https://www.nexusmods.com/mountandblade2bannerlord/mods/9990)). This module has no switch for it. No file of theirs is included or changed.
 - Retinues by bolaft ([Nexus 8847](https://www.nexusmods.com/mountandblade2bannerlord/mods/8847))
 - Hold the Line - Infantry AI by UirosRios ([Nexus 14409](https://www.nexusmods.com/mountandblade2bannerlord/mods/14409))
 - Bodyguards - Companion Escort Overhaul by Exiur, based on Bodyguards by carbon198 ([Nexus 9492](https://www.nexusmods.com/mountandblade2bannerlord/mods/9492))
