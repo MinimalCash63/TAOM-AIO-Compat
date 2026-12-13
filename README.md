@@ -2,13 +2,13 @@
 
 > [!CAUTION]
 > **Read this before you download.**
-> Download the mod here: [TAOM-AIO-Compat-v1.5.72.zip](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/download/v1.5.72/TAOM-AIO-Compat-v1.5.72.zip) (also under [Releases](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest)). Don't use the green Code → Download ZIP button; it has no mod in it. Drag the `TAOM-AIO-Compat` folder from the zip into your Bannerlord `Modules` folder.
+> Download the mod here: [TAOM-AIO-Compat-v1.5.73.zip](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/download/v1.5.73/TAOM-AIO-Compat-v1.5.73.zip) (also under [Releases](https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest)). Don't use the green Code → Download ZIP button; it has no mod in it. Drag the `TAOM-AIO-Compat` folder from the zip into your Bannerlord `Modules` folder.
 
 Website: [minimalcash63.github.io/TAOM-MODS](https://minimalcash63.github.io/TAOM-MODS/), with both TAOM mods and a link to Coodsz's TAOM co-op tools.
 
 Makes popular Bannerlord mods work with TAOM (Tales from the Age of Men) 2.0.41 or newer on Bannerlord 1.5.7. Single player only for now. Checked with TAOM 2.0.42. It doesn't edit or replace those mods; install them from their own pages.
 
-Current version: v1.5.72.
+Current version: v1.5.73.
 
 > [!NOTE]
 > **Libraries:** TAOM provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.
@@ -61,6 +61,7 @@ Current version: v1.5.72.
 - v1.5.70: the load order and the credits name Music from the Waning Age by TheBoyys in place of TAOM - Age of the Ring Music. No switch changed.
 - v1.5.71: the game's own launcher sorts the covered mods below this module and LOTRLOME_Armory above it; one switch that fails at start-up no longer stops the others; fixes for the Lively Animations, Middle-earth sellswords and Xorberax's Legacy switches (see the release notes). No switch added or removed.
 - v1.5.72: at start-up the module logs which TAOM it found and checks the TAOM parts each switch uses; a switch whose TAOM part is missing stands aside and a message at the main menu names it. The public and the Patreon TAOM are handled the same way. No switch added or removed.
+- v1.5.73: every text of this module follows the game's language, in the 12 languages TAOM has besides English (Brazilian Portuguese, Simplified Chinese, Traditional Chinese, German, French, Italian, Japanese, Korean, Polish, Russian, Spanish and Turkish). English stays the default where a text has no translation. The translations are machine translations, not checked by a native speaker; they are in the module's folder `ModuleData\Languages\<language folder>`, with the English of every text in `taom_aio_strings_english.xml` as a reference. Corrections are welcome: open an issue here and name the language and the text. The culture tags on troop and item names use TAOM's own wording in each language. Hold the Line: while "Only TAOM's bracing spears can brace" is on, Hold the Line's "Minimum spear length" setting only affects the spears on that list. No switch added or removed.
 - My Little Warband is not covered; leave it unticked.
 
 ## What each switch does
@@ -106,7 +107,7 @@ Once per game start, at the main menu, the module asks GitHub for the newest rel
 
 The check is one request to GitHub's public API for this repository's latest release. Like any web request, GitHub sees your IP address. Nothing else is sent.
 
-To turn it off: Mod Options > TAOM AIO Compatibility Patch > Warnings > "Check for updates at the main menu" (applies from the next start).
+To turn it off, switch off "Check for updates at the main menu" (applies from the next start).
 
 The notice works from v1.5.49 on, so players on v1.5.24 hear about this version here or on the website.
 
@@ -141,7 +142,7 @@ Load order on Bannerlord 1.5.7, top to bottom in the launcher:
 14. TAOM 2.0.42
 15. TAOM Map 2.0.42
 16. Artems Chariots 1.0.2
-17. TAOM AIO Compatibility Patch 1.5.72
+17. TAOM AIO Compatibility Patch 1.5.73
 18. Smithing Essentials 4.2.0 (TAOM Edition)
 19. Music from the Waning Age 1.4.7
 20. Xorberax's Legacy 1.0.8.8
